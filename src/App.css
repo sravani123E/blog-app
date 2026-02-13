@@ -1,0 +1,18 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #fafaf8;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Brand Colors Reference:
+   Primary Gold-Brown: #8c6a24
+   Neutral Grey: #6e6e6e
+   Deep Warm Brown: #4a3a3d
+   Luxury Gold Accent: #D4af37
+   Deep Plum Accent: #2f1430
+*/
